@@ -64,3 +64,41 @@ This function is used to get the value of a displacement (du,dv) from the coordi
 > _index_ : id number of the motion
 >
 > **Return** : the vector2D containing dUV
+
+***
+**void update_Marker( int index)**
+
+Update the marker position and rotation in the workcell using a motion.
+
+> _index_ : id number of the motion
+>
+> **Return** : set the "Marker" Frame
+
+***
+**void Tracking::set( rw::models::WorkCell::Ptr wc)**
+
+Set a Tracking object with the element of the Workcell wc.
+
+> _wc_ : wc to use to set the object
+>
+> **Return** : set the Tracking object
+
+***
+**void Tracking::tick( int index, bool velocity)**
+
+Like the superLoop function but used for the GUI.
+
+> _index_ : id number of the motion
+> _velocity_ : boolean to use the velocity verification or not
+>
+> **Return** : set the "Marker" Frame
+
+***
+**std::string Tracking::print( rw::models::WorkCell::Ptr wc, int index)**
+
+Return a string with the informations about the algorithm ( index, ...)
+
+> _wc_ : wc to use to print the informations
+> _index_ : index of the motion to print
+>
+> **Return** : set the Tracking object
